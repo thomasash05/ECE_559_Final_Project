@@ -1,0 +1,194 @@
+Finance (yfinance): ERM vs IRM vs IRM Games [trend_regimes]
+
+ Training ERM
+Restart 0
+step         train nll    train acc    test acc
+0            0.72373      0.32122      0.71959     
+100          0.56390      0.55783      0.50000     
+200          0.56331      0.72274      0.27365     
+300          0.56331      0.78619      0.13176     
+400          0.56331      0.77098      0.17568     
+500          0.56332      0.75909      0.19932     
+Final train acc (mean/std across restarts so far):
+0.75909 0.00000
+Final test acc (mean/std across restarts so far):
+0.19932 0.00000
+
+Restart 1
+step         train nll    train acc    test acc
+0            0.66945      0.74190      0.18243     
+100          0.55780      0.56279      0.50676     
+200          0.55759      0.73166      0.21284     
+300          0.55758      0.79213      0.11486     
+400          0.55759      0.76140      0.17905     
+500          0.55759      0.74356      0.20270     
+Final train acc (mean/std across restarts so far):
+0.75132 0.00777
+Final test acc (mean/std across restarts so far):
+0.20101 0.00169
+
+Restart 2
+step         train nll    train acc    test acc
+0            0.72620      0.41441      0.54730     
+100          0.55940      0.55254      0.51689     
+200          0.55789      0.72505      0.24662     
+300          0.55789      0.79808      0.11486     
+400          0.55789      0.78156      0.15878     
+500          0.55789      0.76933      0.19257     
+Final train acc (mean/std across restarts so far):
+0.75733 0.01060
+Final test acc (mean/std across restarts so far):
+0.19820 0.00421
+
+Restart 3
+step         train nll    train acc    test acc
+0            0.67100      0.60542      0.40878     
+100          0.57628      0.55023      0.50676     
+200          0.57605      0.69399      0.26689     
+300          0.57604      0.77363      0.12500     
+400          0.57605      0.74157      0.18919     
+500          0.57605      0.71646      0.21959     
+Final train acc (mean/std across restarts so far):
+0.74711 0.01993
+Final test acc (mean/std across restarts so far):
+0.20355 0.00996
+
+Restart 4
+step         train nll    train acc    test acc
+0            0.68032      0.75281      0.19932     
+100          0.56855      0.55354      0.52703     
+200          0.56838      0.73166      0.26351     
+300          0.56837      0.78817      0.15878     
+400          0.56838      0.77065      0.18243     
+500          0.56838      0.76041      0.20946     
+Final train acc (mean/std across restarts so far):
+0.74977 0.01861
+Final test acc (mean/std across restarts so far):
+0.20473 0.00921
+
+Restart 5
+step         train nll    train acc    test acc
+0            0.68622      0.58625      0.46284     
+100          0.55911      0.55420      0.51351     
+200          0.55883      0.72538      0.20608     
+300          0.55882      0.79742      0.09797     
+400          0.55883      0.78553      0.12500     
+500          0.55883      0.77231      0.14527     
+Final train acc (mean/std across restarts so far):
+0.75353 0.01895
+Final test acc (mean/std across restarts so far):
+0.19482 0.02370
+
+Restart 6
+step         train nll    train acc    test acc
+0            0.67575      0.70291      0.21284     
+100          0.56274      0.54990      0.51689     
+200          0.56253      0.74058      0.21284     
+300          0.56253      0.79379      0.11824     
+400          0.56253      0.77528      0.15878     
+500          0.56254      0.76074      0.19257     
+Final train acc (mean/std across restarts so far):
+0.75456 0.01772
+Final test acc (mean/std across restarts so far):
+0.19450 0.02196
+
+Restart 7
+step         train nll    train acc    test acc
+0            0.69688      0.38169      0.56757     
+100          0.56296      0.55552      0.51014     
+200          0.56248      0.72769      0.26689     
+300          0.56248      0.79147      0.16892     
+400          0.56248      0.76173      0.21284     
+500          0.56249      0.74653      0.23311     
+Final train acc (mean/std across restarts so far):
+0.75355 0.01679
+Final test acc (mean/std across restarts so far):
+0.19932 0.02419
+
+Restart 8
+step         train nll    train acc    test acc
+0            0.68712      0.78255      0.10135     
+100          0.57184      0.54990      0.52027     
+200          0.57164      0.73067      0.23986     
+300          0.57163      0.77958      0.13176     
+400          0.57164      0.75017      0.18919     
+500          0.57164      0.73298      0.23649     
+Final train acc (mean/std across restarts so far):
+0.75127 0.01710
+Final test acc (mean/std across restarts so far):
+0.20345 0.02562
+
+Restart 9
+step         train nll    train acc    test acc
+0            0.67725      0.63351      0.37838     
+100          0.56616      0.55387      0.50676     
+200          0.56589      0.71877      0.25676     
+300          0.56589      0.78453      0.13851     
+400          0.56589      0.75975      0.17568     
+500          0.56589      0.73430      0.22297     
+Final train acc (mean/std across restarts so far):
+0.74957 0.01700
+Final test acc (mean/std across restarts so far):
+0.20541 0.02500
+
+
+ Training IRM
+Restart 0
+step         train nll    train acc    train penalty test acc
+0            0.67704      0.66034      0.00024       0.32095     
+100          0.56460      0.55594      0.00003       0.50000     
+200          0.56456      0.55620      0.00003       0.49662     
+300          0.56456      0.55620      0.00003       0.49662     
+400          0.56456      0.55594      0.00003       0.49324     
+500          0.56456      0.55594      0.00003       0.49324     
+Final train acc (mean/std across restarts so far):
+0.55594 0.00000
+Final test acc (mean/std across restarts so far):
+0.49324 0.00000
+
+Restart 1
+step         train nll    train acc    train penalty test acc
+0            0.68035      0.62790      0.00016       0.42230     
+100          0.55491      0.55852      0.00009       0.51351     
+200          0.55488      0.55852      0.00009       0.51351     
+300          0.55494      0.55852      0.00009       0.51351     
+400          0.55502      0.55852      0.00009       0.51351     
+500          0.55512      0.55878      0.00008       0.51014     
+Final train acc (mean/std across restarts so far):
+0.55736 0.00142
+Final test acc (mean/std across restarts so far):
+0.50169 0.00845
+
+Restart 2
+step         train nll    train acc    train penalty test acc
+0            0.67239      0.60305      0.00039       0.44595     
+100          0.55890      0.55369      0.00000       0.51689     
+200          0.55884      0.55369      0.00000       0.51689     
+300          0.55884      0.55369      0.00000       0.51689     
+400          0.55884      0.55369      0.00000       0.51689     
+500          0.55884      0.55369      0.00000       0.51689     
+Final train acc (mean/std across restarts so far):
+0.55614 0.00208
+Final test acc (mean/std across restarts so far):
+0.50676 0.00995
+
+Restart 3
+step         train nll    train acc    train penalty test acc
+0            0.68495      0.76480      0.00006       0.13851     
+100          0.57589      0.55369      0.00001       0.49662     
+200          0.57586      0.55518      0.00001       0.49324     
+300          0.57586      0.55445      0.00001       0.49324     
+400          0.57587      0.55278      0.00001       0.50000     
+500          0.57587      0.55202      0.00001       0.50338     
+Final train acc (mean/std across restarts so far):
+0.55511 0.00254
+Final test acc (mean/std across restarts so far):
+0.50591 0.00874
+
+Restart 4
+step         train nll    train acc    train penalty test acc
+0            0.69010      0.62231      0.00001       0.39865     
+100          0.56836      0.55445      0.00000       0.52703     
+200          0.56831      0.55514      0.00000       0.52703     
+300          0.56831      0.55514      0.00000       0.52703     
+400          0.56831      0.55514      0.00000       0.52703     
